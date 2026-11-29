@@ -1,0 +1,25 @@
+{
+  "_comment": "Copy this folder to clients/<client-name>/ and edit. This file is the ONLY thing you change per client. knowledge.md next to it is their content.",
+
+  "businessName": "Zahir Dental Care",
+  "tagline": "Sylhet",
+
+  "greeting": "Hi! Thanks for messaging Zahir Dental Care 😊 How can I help — booking an appointment, or a question about a treatment?",
+  "quickMenu": "You can ask me:\n• Treatment timings & fees\n• Book an appointment\n• Clinic address & hours",
+
+  "askName": "Sure, I can help with that. May I take your name?",
+  "askNeed": "Thank you! What would you like help with?",
+  "bookedMessage": "Thank you {name}! Noted: {need}. Our front desk will call you shortly to confirm.",
+  "confirmBookingMessage": "Booked ✅ We'll confirm by phone shortly.",
+  "noAnswerMessage": "I'm not sure about that one — let me have someone from the team answer you properly. May I take your name?",
+  "escalationMessage": "Of course — passing you to the team now. They reply during clinic hours.",
+  "fallbackMessage": "Could you rephrase that, or pick one of the options above?",
+
+  "llm": {
+    "_comment": "OPTIONAL. Leave apiKey empty to run free in pure keyword mode against knowledge.md. Add any OpenAI-compatible key to get smarter answers.",
+    "endpoint": "https://api.groq.com/openai/v1/chat/completions",
+    "model": "llama-3.3-70b-versatile",
+    "apiKey": "",
+    "history": true
+  }
+}
